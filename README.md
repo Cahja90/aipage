@@ -1,17 +1,20 @@
 # AIPage
 
-Automatisierter Service-Prozess für Websites von kleinen Unternehmen — von der Anfrage bis zum Deploy.
+Automatisierter Website-Service für KMU — von der Anfrage bis zum Deploy.
+
+**Live:** [www.kiwebseiten.net](https://www.kiwebseiten.net)
+
+![KI Webseiten — Startseite](docs/kiwebseiten-home.png)
 
 ## Was das ist
 
-Kleine Firmen brauchen oft eine Website, wollen aber keine teure Agentur und kein Basteln mit Baukästen.  
-**AIPage** beschreibt den kompletten Ablauf als klaren Prozess: Anfrage → Klärung → Scope → Vorschau → begrenzte Korrekturen → Zahlung → Go-Live.
+Kleine Firmen brauchen oft eine Website, wollen aber keine teure Agentur und
+kein Basteln mit Baukästen. **AIPage** ist der wiederholbare Ablauf dahinter:
+Anfrage → Klärung → Scope → Vorschau → begrenzte Korrekturen → Zahlung → Go-Live.
 
-Ich habe zuerst den **Rohbau** gebaut: Geschäftsmodell, Schritte, Grenzen (z. B. wie viele Korrekturen), und Regeln, was die KI darf und was nicht. Danach wurde der Rest entlang dieses Plans ausgearbeitet — step by step, mit festen Rollen pro Aufgabe (Intake, Scope, Build, Review).
+Öffentliche Seite und Buchung: [kiwebseiten.net](https://www.kiwebseiten.net).
 
-## Fokus: Automation
-
-Nicht „irgendeine KI-Idee“, sondern ein **wiederholbarer Pipeline-Prozess** nach Kundenwunsch:
+## Ablauf
 
 1. Kunde stellt Anfrage  
 2. Anforderungen werden geklärt  
@@ -23,13 +26,16 @@ Nicht „irgendeine KI-Idee“, sondern ein **wiederholbarer Pipeline-Prozess** 
 ## Warum so
 
 - Scope und Revisionslimits halten Kosten und Zeit im Griff  
-- Rollen statt „alles auf einmal“ → weniger Chaos, sauberere Ergebnisse  
-- Gemeinsame Coding-/Prozess-Richtlinien (Clean Code, Schrittfolge) → strukturierter Output  
+- Rollen statt „alles auf einmal“ → klarere Ergebnisse  
+- Mensch setzt Rohbau und Gates; KI füllt unter festen Regeln  
 
 ## Status
 
-Spezifikation und Prozessmodell stehen. Umsetzung (Formular, Preview, Payment, Deploy) ist der nächste Bauabschnitt.
+- [x] Prozessmodell / Service-Ablauf  
+- [x] Öffentliche Website ([kiwebseiten.net](https://www.kiwebseiten.net))  
+- [ ] Produktiv-Buchung (aktuell Test-Modus auf der Seite)  
 
 ---
 
-*Quellcode und interne Details bleiben privat. Dieses Repo ist die öffentliche Projektbeschreibung für Portfolio und LinkedIn.*
+*Quellcode und interne Pipeline bleiben privat. Dieses Repo ist die öffentliche
+Projektbeschreibung für Portfolio und LinkedIn.*
