@@ -1,6 +1,8 @@
 # AIPage
 
 Automatisierter Website-Service für KMU — von der Anfrage bis zum Deploy.
+Die Seite läuft vollständig autonom. Von Anfrage bis Marketing und dem Fertigen Produkt.
+Genau das System bieten wir auch an. 
 
 **Live:** [www.kiwebseiten.net](https://www.kiwebseiten.net)
 
