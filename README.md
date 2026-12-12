@@ -1,4 +1,4 @@
-# AIPage
+
 
 Automatisierter Website-Service für KMU — von der Anfrage bis zum Deploy.
 Die Seite läuft vollständig autonom. Von Anfrage bis Marketing und dem Fertigen Produkt.
@@ -11,7 +11,7 @@ Genau das System bieten wir auch an.
 ## Was das ist
 
 Kleine Firmen brauchen oft eine Website, wollen aber keine teure Agentur und
-kein Basteln mit Baukästen. **AIPage** ist der wiederholbare Ablauf dahinter:
+kein Basteln mit Baukästen. **KIwebseiten** ist der wiederholbare Ablauf dahinter:
 Anfrage → Klärung → Scope → Vorschau → begrenzte Korrekturen → Zahlung → Go-Live.
 
 Öffentliche Seite und Buchung: [kiwebseiten.net](https://www.kiwebseiten.net).
